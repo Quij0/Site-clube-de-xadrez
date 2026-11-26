@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quij0.github.io/Site-clube-de-xadrez/sitemap.xml
