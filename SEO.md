@@ -20,8 +20,8 @@
 
 ## Validação de dados estruturados
 
-![Index.hmtl](images/SchemaAvaliacaoIndex.png)
-![Sobre.html](images/SchemaAvaliacaoSobre.png)
+1. Index.html ![Index.hmtl](images/SchemaAvaliacaoIndex.png)
+2. Sobre.html ![Sobre.html](images/SchemaAvaliacaoSobre.png)
 
 ## Lighthouse — celular
 
@@ -36,6 +36,6 @@ Executar o Lighthouse no Chrome DevTools, com o modo **Mobile**, uma vez antes d
 
 ## Evidências
 
-- ![validação JSON-LD](images/validacao.png.png)
-- ![Lighthouse mobile antes](images/LightHouseAntes.png)
-- ![Lighthouse mobile depois](images/LightHouseDepois.png)
+1. Validação JSON-LD ![Validação JSON-LD](images/validacao.png)
+2. Lighthouse mobile antes ![Lighthouse mobile antes](images/LightHouseAntes.png)
+3. Lighthouse mobile depois ![Lighthouse mobile depois](images/LightHouseDepois.png)
