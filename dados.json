@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "nome": "Magnus Carlsen",
+    "titulo": "GM",
+    "anoNascimento": 1990,
+    "emAtividade": true,
+    "especialidades": [
+      "Estratégia",
+      "Finais",
+      "Ataque"
+    ],
+    "origem": {
+      "cidade": "Tønsberg",
+      "pais": "Noruega",
+      "continente": "Europa"
+    },
+    "titulosMundiais": 5
+  },
+  {
+    "id": 2,
+    "nome": "Garry Kasparov",
+    "titulo": "GM",
+    "anoNascimento": 1963,
+    "emAtividade": false,
+    "especialidades": [
+      "Ataque",
+      "Preparação",
+      "Aberturas"
+    ],
+    "origem": {
+      "cidade": "Baku",
+      "pais": "Azerbaijão",
+      "continente": "Ásia"
+    },
+    "titulosMundiais": 6
+  },
+  {
+    "id": 3,
+    "nome": "Viswanathan Anand",
+    "titulo": "GM",
+    "anoNascimento": 1969,
+    "emAtividade": true,
+    "especialidades": [
+      "Estratégia",
+      "Aberturas",
+      "Finais"
+    ],
+    "origem": {
+      "cidade": "Chennai",
+      "pais": "Índia",
+      "continente": "Ásia"
+    },
+    "titulosMundiais": 5
+  },
+  {
+    "id": 4,
+    "nome": "Judit Polgár",
+    "titulo": "GM",
+    "anoNascimento": 1976,
+    "emAtividade": false,
+    "especialidades": [
+      "Ataque",
+      "Tática",
+      "Combinação"
+    ],
+    "origem": {
+      "cidade": "Budapeste",
+      "pais": "Hungria",
+      "continente": "Europa"
+    },
+    "titulosMundiais": 0
+  },
+  {
+    "id": 5,
+    "nome": "Hikaru Nakamura",
+    "titulo": "GM",
+    "anoNascimento": 1987,
+    "emAtividade": true,
+    "especialidades": [
+      "Blitz",
+      "Bullet",
+      "Tática"
+    ],
+    "origem": {
+      "cidade": "Hirakata",
+      "pais": "Japão",
+      "continente": "Ásia"
+    },
+    "titulosMundiais": 0
+  },
+  {
+    "id": 6,
+    "nome": "Fabiano Caruana",
+    "titulo": "GM",
+    "anoNascimento": 1992,
+    "emAtividade": true,
+    "especialidades": [
+      "Preparação",
+      "Aberturas",
+      "Estratégia"
+    ],
+    "origem": {
+      "cidade": "Miami",
+      "pais": "Estados Unidos",
+      "continente": "América do Norte"
+    },
+    "titulosMundiais": 0
+  },
+  {
+    "id": 7,
+    "nome": "Ding Liren",
+    "titulo": "GM",
+    "anoNascimento": 1992,
+    "emAtividade": true,
+    "especialidades": [
+      "Defesa",
+      "Estratégia",
+      "Finais"
+    ],
+    "origem": {
+      "cidade": "Wenzhou",
+      "pais": "China",
+      "continente": "Ásia"
+    },
+    "titulosMundiais": 1
+  },
+  {
+    "id": 8,
+    "nome": "Ian Nepomniachtchi",
+    "titulo": "GM",
+    "anoNascimento": 1990,
+    "emAtividade": true,
+    "especialidades": [
+      "Ataque",
+      "Aberturas",
+      "Tática"
+    ],
+    "origem": {
+      "cidade": "Bryansk",
+      "pais": "Rússia",
+      "continente": "Europa"
+    },
+    "titulosMundiais": 0
+  },
+  {
+    "id": 9,
+    "nome": "Bobby Fischer",
+    "titulo": "GM",
+    "anoNascimento": 1943,
+    "emAtividade": false,
+    "especialidades": [
+      "Aberturas",
+      "Precisão",
+      "Finais"
+    ],
+    "origem": {
+      "cidade": "Chicago",
+      "pais": "Estados Unidos",
+      "continente": "América do Norte"
+    },
+    "titulosMundiais": 1
+  },
+  {
+    "id": 10,
+    "nome": "Anatoly Karpov",
+    "titulo": "GM",
+    "anoNascimento": 1951,
+    "emAtividade": false,
+    "especialidades": [
+      "Estratégia",
+      "Profilaxia",
+      "Finais"
+    ],
+    "origem": {
+      "cidade": "Zlatoust",
+      "pais": "Rússia",
+      "continente": "Europa"
+    },
+    "titulosMundiais": 3
+  },
+  {
+    "id": 11,
+    "nome": "José Raúl Capablanca",
+    "titulo": "GM",
+    "anoNascimento": 1888,
+    "emAtividade": false,
+    "especialidades": [
+      "Finais",
+      "Estratégia",
+      "Precisão"
+    ],
+    "origem": {
+      "cidade": "Havana",
+      "pais": "Cuba",
+      "continente": "América do Norte"
+    },
+    "titulosMundiais": 1
+  },
+  {
+    "id": 12,
+    "nome": "Gukesh Dommaraju",
+    "titulo": "GM",
+    "anoNascimento": 2006,
+    "emAtividade": true,
+    "especialidades": [
+      "Ataque",
+      "Cálculo",
+      "Tática"
+    ],
+    "origem": {
+      "cidade": "Chennai",
+      "pais": "Índia",
+      "continente": "Ásia"
+    },
+    "titulosMundiais": 1
+  }
+]
