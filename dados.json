@@ -1,218 +1,164 @@
 [
   {
-    "id": 1,
-    "nome": "Magnus Carlsen",
-    "titulo": "GM",
-    "anoNascimento": 1990,
-    "emAtividade": true,
-    "especialidades": [
-      "Estratégia",
-      "Finais",
-      "Ataque"
-    ],
-    "origem": {
-      "cidade": "Tønsberg",
-      "pais": "Noruega",
-      "continente": "Europa"
-    },
-    "titulosMundiais": 5
-  },
-  {
-    "id": 2,
+    "id": "kasparov",
     "nome": "Garry Kasparov",
-    "titulo": "GM",
-    "anoNascimento": 1963,
-    "emAtividade": false,
-    "especialidades": [
-      "Ataque",
-      "Preparação",
-      "Aberturas"
+    "pais": "Rússia",
+    "nascimento": 1963,
+    "categoria": [
+      "moderno"
     ],
-    "origem": {
-      "cidade": "Baku",
-      "pais": "Azerbaijão",
-      "continente": "Ásia"
-    },
-    "titulosMundiais": 6
+    "periodo": "1985–2000",
+    "titulos": "Sim",
+    "descricao": "Grande mestre russo e campeão mundial de 1985 a 2000. É reconhecido por sua preparação profunda, energia competitiva e influência na teoria das aberturas."
   },
   {
-    "id": 3,
-    "nome": "Viswanathan Anand",
-    "titulo": "GM",
-    "anoNascimento": 1969,
-    "emAtividade": true,
-    "especialidades": [
-      "Estratégia",
-      "Aberturas",
-      "Finais"
-    ],
-    "origem": {
-      "cidade": "Chennai",
-      "pais": "Índia",
-      "continente": "Ásia"
-    },
-    "titulosMundiais": 5
-  },
-  {
-    "id": 4,
-    "nome": "Judit Polgár",
-    "titulo": "GM",
-    "anoNascimento": 1976,
-    "emAtividade": false,
-    "especialidades": [
-      "Ataque",
-      "Tática",
-      "Combinação"
-    ],
-    "origem": {
-      "cidade": "Budapeste",
-      "pais": "Hungria",
-      "continente": "Europa"
-    },
-    "titulosMundiais": 0
-  },
-  {
-    "id": 5,
-    "nome": "Hikaru Nakamura",
-    "titulo": "GM",
-    "anoNascimento": 1987,
-    "emAtividade": true,
-    "especialidades": [
-      "Blitz",
-      "Bullet",
-      "Tática"
-    ],
-    "origem": {
-      "cidade": "Hirakata",
-      "pais": "Japão",
-      "continente": "Ásia"
-    },
-    "titulosMundiais": 0
-  },
-  {
-    "id": 6,
-    "nome": "Fabiano Caruana",
-    "titulo": "GM",
-    "anoNascimento": 1992,
-    "emAtividade": true,
-    "especialidades": [
-      "Preparação",
-      "Aberturas",
-      "Estratégia"
-    ],
-    "origem": {
-      "cidade": "Miami",
-      "pais": "Estados Unidos",
-      "continente": "América do Norte"
-    },
-    "titulosMundiais": 0
-  },
-  {
-    "id": 7,
-    "nome": "Ding Liren",
-    "titulo": "GM",
-    "anoNascimento": 1992,
-    "emAtividade": true,
-    "especialidades": [
-      "Defesa",
-      "Estratégia",
-      "Finais"
-    ],
-    "origem": {
-      "cidade": "Wenzhou",
-      "pais": "China",
-      "continente": "Ásia"
-    },
-    "titulosMundiais": 1
-  },
-  {
-    "id": 8,
-    "nome": "Ian Nepomniachtchi",
-    "titulo": "GM",
-    "anoNascimento": 1990,
-    "emAtividade": true,
-    "especialidades": [
-      "Ataque",
-      "Aberturas",
-      "Tática"
-    ],
-    "origem": {
-      "cidade": "Bryansk",
-      "pais": "Rússia",
-      "continente": "Europa"
-    },
-    "titulosMundiais": 0
-  },
-  {
-    "id": 9,
-    "nome": "Bobby Fischer",
-    "titulo": "GM",
-    "anoNascimento": 1943,
-    "emAtividade": false,
-    "especialidades": [
-      "Aberturas",
-      "Precisão",
-      "Finais"
-    ],
-    "origem": {
-      "cidade": "Chicago",
-      "pais": "Estados Unidos",
-      "continente": "América do Norte"
-    },
-    "titulosMundiais": 1
-  },
-  {
-    "id": 10,
+    "id": "karpov",
     "nome": "Anatoly Karpov",
-    "titulo": "GM",
-    "anoNascimento": 1951,
-    "emAtividade": false,
-    "especialidades": [
-      "Estratégia",
-      "Profilaxia",
-      "Finais"
+    "pais": "Rússia",
+    "nascimento": 1951,
+    "categoria": [
+      "classico",
+      "moderno"
     ],
-    "origem": {
-      "cidade": "Zlatoust",
-      "pais": "Rússia",
-      "continente": "Europa"
-    },
-    "titulosMundiais": 3
+    "periodo": "1975–1985",
+    "titulos": "Sim",
+    "descricao": "Campeão mundial de 1975 a 1985, conhecido por seu estilo posicional, precisão técnica e capacidade de transformar pequenas vantagens em vitórias."
   },
   {
-    "id": 11,
+    "id": "fischer",
+    "nome": "Bobby Fischer",
+    "pais": "Estados Unidos",
+    "nascimento": 1943,
+    "categoria": [
+      "classico"
+    ],
+    "periodo": "1972–1975",
+    "titulos": "Sim",
+    "descricao": "Campeão mundial em 1972. Sua vitória sobre Boris Spassky marcou um momento histórico para o xadrez e ampliou o interesse internacional pelo jogo."
+  },
+  {
+    "id": "capablanca",
     "nome": "José Raúl Capablanca",
-    "titulo": "GM",
-    "anoNascimento": 1888,
-    "emAtividade": false,
-    "especialidades": [
-      "Finais",
-      "Estratégia",
-      "Precisão"
+    "pais": "Cuba",
+    "nascimento": 1888,
+    "categoria": [
+      "classico"
     ],
-    "origem": {
-      "cidade": "Havana",
-      "pais": "Cuba",
-      "continente": "América do Norte"
-    },
-    "titulosMundiais": 1
+    "periodo": "1921–1927",
+    "titulos": "Sim",
+    "descricao": "Campeão mundial de 1921 a 1927. Ficou conhecido pela clareza de cálculo, simplicidade elegante e grande domínio dos finais."
   },
   {
-    "id": 12,
-    "nome": "Gukesh Dommaraju",
-    "titulo": "GM",
-    "anoNascimento": 2006,
-    "emAtividade": true,
-    "especialidades": [
-      "Ataque",
-      "Cálculo",
-      "Tática"
+    "id": "alekhine",
+    "nome": "Alexander Alekhine",
+    "pais": "Rússia / França",
+    "nascimento": 1892,
+    "categoria": [
+      "classico"
     ],
-    "origem": {
-      "cidade": "Chennai",
-      "pais": "Índia",
-      "continente": "Ásia"
-    },
-    "titulosMundiais": 1
+    "periodo": "1927–1935 e 1937–1946",
+    "titulos": "Sim",
+    "descricao": "Campeão mundial em dois períodos. Tornou-se célebre por seu estilo combinativo e pela criatividade tática."
+  },
+  {
+    "id": "botvinnik",
+    "nome": "Mikhail Botvinnik",
+    "pais": "União Soviética",
+    "nascimento": 1911,
+    "categoria": [
+      "classico"
+    ],
+    "periodo": "1948–1963",
+    "titulos": "Sim",
+    "descricao": "Figura central da escola soviética de xadrez. Foi campeão mundial em diferentes períodos e contribuiu para a preparação científica dos jogadores."
+  },
+  {
+    "id": "tal",
+    "nome": "Mikhail Tal",
+    "pais": "Letônia / União Soviética",
+    "nascimento": 1936,
+    "categoria": [
+      "classico"
+    ],
+    "periodo": "1960–1961",
+    "titulos": "Sim",
+    "descricao": "O Mago de Riga foi campeão mundial em 1960. Seu estilo tático, cheio de sacrifícios e complicações, tornou suas partidas muito populares."
+  },
+  {
+    "id": "carlsen",
+    "nome": "Magnus Carlsen",
+    "pais": "Noruega",
+    "nascimento": 1990,
+    "categoria": [
+      "moderno"
+    ],
+    "periodo": "2013–2023",
+    "titulos": "Sim",
+    "descricao": "Grande mestre norueguês que conquistou o título mundial em 2013. Destaca-se pela versatilidade, resistência e excelência em diferentes formatos de jogo."
+  },
+  {
+    "id": "ju",
+    "nome": "Ju Wenjun",
+    "pais": "China",
+    "nascimento": 1991,
+    "categoria": [
+      "moderno",
+      "feminino"
+    ],
+    "periodo": "2018–presente (reinado em diferentes ciclos)",
+    "titulos": "Sim",
+    "descricao": "Grande mestre chinesa e campeã mundial feminina em diferentes ciclos. É reconhecida pela consistência e força técnica."
+  },
+  {
+    "id": "hou",
+    "nome": "Hou Yifan",
+    "pais": "China",
+    "nascimento": 1994,
+    "categoria": [
+      "moderno",
+      "feminino"
+    ],
+    "periodo": "2010–2012, 2013–2015 e 2016–2017",
+    "titulos": "Sim",
+    "descricao": "Uma das maiores enxadristas da história. Tornou-se campeã mundial feminina ainda muito jovem e também se destacou em torneios abertos."
+  },
+  {
+    "id": "polgar",
+    "nome": "Judit Polgár",
+    "pais": "Hungria",
+    "nascimento": 1976,
+    "categoria": [
+      "moderno",
+      "feminino"
+    ],
+    "periodo": "Não conquistou o título mundial absoluto",
+    "titulos": "Não",
+    "descricao": "Considerada uma das maiores jogadoras de todos os tempos. Competiu no mais alto nível em torneios abertos e venceu diversos campeões mundiais."
+  },
+  {
+    "id": "mequinho",
+    "nome": "Henrique Mecking (Mequinho)",
+    "pais": "Brasil",
+    "nascimento": 1952,
+    "categoria": [
+      "moderno",
+      "brasileiro"
+    ],
+    "periodo": "Não conquistou o título mundial",
+    "titulos": "Não",
+    "descricao": "Grande mestre brasileiro que alcançou o terceiro lugar no ranking mundial em 1977. É um dos nomes mais importantes da história do xadrez brasileiro."
+  },
+  {
+    "id": "juliana",
+    "nome": "Juliana Terao",
+    "pais": "Brasil",
+    "nascimento": 1991,
+    "categoria": [
+      "brasileiro",
+      "feminino"
+    ],
+    "periodo": "Campeã brasileira feminina em diferentes edições",
+    "titulos": "Não",
+    "descricao": "Enxadrista brasileira e múltipla campeã nacional. Representa uma geração de jogadoras que fortaleceu a presença do Brasil em competições femininas."
   }
 ]

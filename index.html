@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="claro">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Clube de xadrez em Uberaba com aulas para iniciantes, torneios amistosos e encontros para praticar estratégia e conhecer jogadores.">
+  <meta name="description" content="Clube Xeque-Mate em Uberaba: aulas de xadrez, torneios amistosos, encontros e catálogo de grandes jogadores.">
   <link rel="canonical" href="https://quij0.github.io/Site-clube-de-xadrez/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -12,43 +12,46 @@
   <meta property="og:description" content="Aulas de xadrez para iniciantes, torneios amistosos e encontros para todos os níveis.">
   <meta property="og:url" content="https://quij0.github.io/Site-clube-de-xadrez/">
   <meta property="og:image" content="https://quij0.github.io/Site-clube-de-xadrez/imagem-compartilhamento.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Arte do Clube Xeque-Mate com tabuleiro de xadrez">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Clube de Xadrez em Uberaba | Clube Xeque-Mate</title>
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <title>Clube de Xadrez em Uberaba | Clube Xeque-Mate</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Clube Xeque-Mate",
     "description": "Clube de xadrez com aulas para iniciantes, torneios amistosos e encontros para praticar e compartilhar conhecimento.",
-    "url": "https://quij0.github.io/Site-clube-de-xadrez/",
-    "image": "https://quij0.github.io/Site-clube-de-xadrez/imagem-compartilhamento.jpg"
+    "url": "https://quij0.github.io/Site-clube-de-xadrez/"
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
   <header class="site-header">
     <div class="container header-content">
-      <a class="brand" href="#inicio" aria-label="Clube Xeque-Mate - início">
+      <a class="brand" href="index.html" aria-label="Clube Xeque-Mate - início">
         <span class="brand-mark" aria-hidden="true">♞</span>
         <span>CLUBE <strong>XEQUE-MATE</strong></span>
       </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Abrir menu</span>
+      </button>
       <nav aria-label="Navegação principal">
-        <ul>
-          <li><a href="#sobre">O clube</a></li>
-          <li><a href="sobre.html">Conheça nossa história</a></li>
+        <ul id="menu-principal" hidden>
+          <li><a href="index.html" aria-current="page">O clube</a></li>
+          <li><a href="sobre.html">Nossa história</a></li>
           <li><a href="jogadores.html">Jogadores</a></li>
           <li><a href="#atividades">Atividades</a></li>
           <li><a href="#agenda">Agenda</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false">
+        <span aria-hidden="true">◐</span> <span class="theme-label">Tema escuro</span>
+      </button>
     </div>
   </header>
 
@@ -70,11 +73,10 @@
           <p>O <strong>Clube Xeque-Mate</strong> reúne pessoas de todas as idades em torno do xadrez. Aqui, cada partida é uma oportunidade de desenvolver o raciocínio, exercitar a paciência e fazer novas amizades.</p>
           <p>Não é necessário ter experiência: recebemos quem está aprendendo suas primeiras jogadas e também quem busca partidas competitivas.</p>
           <p class="highlight">Nossa missão é tornar o xadrez acessível, divertido e acolhedor para todos.</p>
-          <p>Conheça também <a href="sobre.html">a história e os valores do Clube Xeque-Mate</a>.</p>
+          <p>Conheça também <a href="sobre.html">a história e os valores do Clube Xeque-Mate</a> ou explore nosso <a href="jogadores.html">catálogo de grandes jogadores</a>.</p>
         </div>
         <figure class="photo-card">
-          <img src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
-               alt="Tabuleiro de xadrez preparado para uma partida" width="900" height="650" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Tabuleiro de xadrez preparado para uma partida" width="900" height="650" loading="lazy">
           <figcaption>Uma partida começa com uma boa decisão.</figcaption>
         </figure>
       </div>
@@ -87,38 +89,24 @@
         <div class="article-grid">
           <article class="activity-card">
             <figure>
-              <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
-                   alt="Peças de xadrez posicionadas sobre o tabuleiro" width="800" height="560" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Peças de xadrez posicionadas sobre o tabuleiro" width="800" height="560" loading="lazy">
               <figcaption>Aprenda no seu ritmo</figcaption>
             </figure>
-            <div class="card-content">
-              <h3>Aulas para iniciantes</h3>
-              <p>Aprenda o movimento das peças, regras especiais, estratégias básicas e os primeiros xeques-mates.</p>
-            </div>
+            <div class="card-content"><h3>Aulas para iniciantes</h3><p>Aprenda o movimento das peças, regras especiais, estratégias básicas e os primeiros xeques-mates.</p></div>
           </article>
-
           <article class="activity-card">
             <figure>
-              <img src="https://images.unsplash.com/photo-1560174038-da43ac74f01b?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
-                   alt="Jogo de xadrez em andamento visto de perto" width="800" height="560" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1560174038-da43ac74f01b?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Jogo de xadrez em andamento visto de perto" width="800" height="560" loading="lazy">
               <figcaption>Desafie seus limites</figcaption>
             </figure>
-            <div class="card-content">
-              <h3>Torneios amistosos</h3>
-              <p>Participe de competições internas, conheça outros jogadores e coloque suas habilidades à prova.</p>
-            </div>
+            <div class="card-content"><h3>Torneios amistosos</h3><p>Participe de competições internas, conheça outros jogadores e coloque suas habilidades à prova.</p></div>
           </article>
-
           <article class="activity-card">
             <figure>
-              <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
-                   alt="Tabuleiro de xadrez com peças em posição de jogo" width="800" height="560" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Tabuleiro de xadrez com peças em posição de jogo" width="800" height="560" loading="lazy">
               <figcaption>Compartilhe conhecimento</figcaption>
             </figure>
-            <div class="card-content">
-              <h3>Encontros e análise</h3>
-              <p>Revise partidas, troque ideias sobre aberturas e finais e aprenda com a experiência da comunidade.</p>
-            </div>
+            <div class="card-content"><h3>Encontros e análise</h3><p>Revise partidas, troque ideias sobre aberturas e finais e aprenda com a experiência da comunidade.</p></div>
           </article>
         </div>
       </div>
@@ -132,33 +120,11 @@
         <div class="table-wrap">
           <table>
             <caption>Atividades regulares do Clube Xeque-Mate</caption>
-            <thead>
-              <tr>
-                <th scope="col">Dia</th>
-                <th scope="col">Atividade</th>
-                <th scope="col">Horário</th>
-                <th scope="col">Público</th>
-              </tr>
-            </thead>
+            <thead><tr><th scope="col">Dia</th><th scope="col">Atividade</th><th scope="col">Horário</th><th scope="col">Público</th></tr></thead>
             <tbody>
-              <tr>
-                <th scope="row">Terça-feira</th>
-                <td>Aula para iniciantes</td>
-                <td>18h30 – 19h30</td>
-                <td>Todos os níveis</td>
-              </tr>
-              <tr>
-                <th scope="row">Quinta-feira</th>
-                <td>Prática livre</td>
-                <td>19h – 21h</td>
-                <td>Todos os níveis</td>
-              </tr>
-              <tr>
-                <th scope="row">Sábado</th>
-                <td>Torneio amistoso</td>
-                <td>14h – 17h</td>
-                <td>Inscritos</td>
-              </tr>
+              <tr><th scope="row">Terça-feira</th><td>Aula para iniciantes</td><td>18h30 – 19h30</td><td>Todos os níveis</td></tr>
+              <tr><th scope="row">Quinta-feira</th><td>Prática livre</td><td>19h – 21h</td><td>Todos os níveis</td></tr>
+              <tr><th scope="row">Sábado</th><td>Torneio amistoso</td><td>14h – 17h</td><td>Inscritos</td></tr>
             </tbody>
           </table>
         </div>
@@ -166,25 +132,12 @@
       </div>
     </section>
 
-    <aside class="club-tip">
-      <div class="container">
-        <strong>Dica para quem está começando:</strong> <em>pratique uma jogada de cada vez</em> e aproveite cada partida como uma oportunidade de aprender.
-      </div>
-    </aside>
+    <aside class="club-tip"><div class="container"><strong>Dica para quem está começando:</strong> <em>pratique uma jogada de cada vez</em> e aproveite cada partida como uma oportunidade de aprender.</div></aside>
 
     <section class="section section-dark">
       <div class="container quote-layout">
-        <div>
-          <p class="eyebrow">NOSSO ESPAÇO</p>
-          <h2>Uma mesa, 64 casas e infinitas possibilidades.</h2>
-          <p>Venha conhecer o clube, assistir a uma partida ou participar de uma aula experimental.</p>
-        </div>
-        <address>
-          <strong>Clube Xeque-Mate</strong><br>
-          Rua das Palmeiras, 120 — Centro<br>
-          Uberaba – MG<br>
-          <a href="mailto:contato@clubexequemate.com.br">contato@clubexequemate.com.br</a>
-        </address>
+        <div><p class="eyebrow">NOSSO ESPAÇO</p><h2>Uma mesa, 64 casas e infinitas possibilidades.</h2><p>Venha conhecer o clube, assistir a uma partida ou participar de uma aula experimental.</p></div>
+        <address><strong>Clube Xeque-Mate</strong><br>Rua das Palmeiras, 120 — Centro<br>Uberaba – MG<br><a href="mailto:contato@clubexequemate.com.br">contato@clubexequemate.com.br</a></address>
       </div>
     </section>
 
@@ -196,42 +149,46 @@
           <p>Preencha o formulário para tirar dúvidas ou demonstrar interesse em participar das atividades.</p>
           <p class="contact-detail"><strong>Encontro regular:</strong> <time datetime="14:00">aos sábados, às 14h</time>.</p>
         </div>
-
-        <form action="mailto:contato@clubexequemate.com.br" method="post" enctype="text/plain">
+        <form class="contact-form" action="mailto:contato@clubexequemate.com.br" method="post" enctype="text/plain" novalidate>
           <fieldset>
             <legend>Formulário de contato</legend>
-
             <div class="form-field">
               <label for="nome">Nome completo</label>
-              <input type="text" id="nome" name="nome" autocomplete="name" required>
+              <input type="text" id="nome" name="nome" autocomplete="name" minlength="3" required aria-describedby="erro-nome">
+              <small class="field-error" id="erro-nome"></small>
             </div>
-
             <div class="form-field">
               <label for="email">E-mail</label>
-              <input type="email" id="email" name="email" autocomplete="email" required>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="erro-email">
+              <small class="field-error" id="erro-email"></small>
             </div>
-
             <div class="form-field">
-              <label for="telefone">Telefone (opcional)</label>
-              <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(34) 99999-9999">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(34) 99999-9999" pattern="\(?[0-9]{2}\)? ?9?[0-9]{4}-?[0-9]{4}" minlength="10" required aria-describedby="erro-telefone">
+              <small class="field-error" id="erro-telefone"></small>
             </div>
-
+            <div class="form-field">
+              <label for="idade">Idade</label>
+              <input type="number" id="idade" name="idade" min="6" max="120" required aria-describedby="erro-idade">
+              <small class="field-error" id="erro-idade"></small>
+            </div>
             <div class="form-field">
               <label for="assunto">Assunto</label>
-              <select id="assunto" name="assunto" required>
+              <select id="assunto" name="assunto" required aria-describedby="erro-assunto">
                 <option value="">Selecione uma opção</option>
                 <option value="Aulas">Quero fazer aulas</option>
                 <option value="Torneios">Quero participar de torneios</option>
                 <option value="Duvidas">Tenho uma dúvida</option>
               </select>
+              <small class="field-error" id="erro-assunto"></small>
             </div>
-
             <div class="form-field">
               <label for="mensagem">Mensagem</label>
-              <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+              <textarea id="mensagem" name="mensagem" rows="5" minlength="10" required aria-describedby="erro-mensagem"></textarea>
+              <small class="field-error" id="erro-mensagem"></small>
             </div>
-
             <button class="button" type="submit">Enviar mensagem</button>
+            <p class="form-feedback" role="status" aria-live="polite"></p>
           </fieldset>
         </form>
       </div>
@@ -239,10 +196,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-content">
-      <p>© 2026 Clube Xeque-Mate. Todos os direitos reservados.</p>
-      <a href="#inicio">Voltar ao topo ↑</a>
-    </div>
+    <div class="container footer-content"><p>© 2026 Clube Xeque-Mate. Todos os direitos reservados.</p><a href="#inicio">Voltar ao topo ↑</a></div>
   </footer>
 </body>
 </html>

@@ -28,9 +28,9 @@
 Executar o Lighthouse no Chrome DevTools, com o modo **Mobile**, uma vez antes das otimizações (usar o relatório inicial, se tiver sido salvo) e outra depois das otimizações. Não preencher com valores estimados.
 
 | Métrica | Antes | Depois |
-| Performance | 98 | 100 |
+| Performance | 97 | 100 |
 | Acessibilidade | 96 | 96 |
-| Boas práticas | 96 | 100 |
+| Boas práticas | 77 | 100 |
 | SEO | 100 | 100 |
 
 

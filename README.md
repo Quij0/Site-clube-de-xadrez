@@ -1,63 +1,76 @@
-# Clube Xeque-Mate
+# Clube Xeque-Mate — Atividade 4
 
-Site institucional de um clube de xadrez, desenvolvido com HTML5, CSS3 e JavaScript.
+Site integrado do Clube Xeque-Mate, desenvolvido com HTML, CSS e JavaScript puro.
 
-## Arquivos
+## Publicação
 
-- `index.html`: estrutura e conteúdo do site.
-- `style.css`: estilos, cores e responsividade.
-- `sobre.html`: página sobre a história do clube.
-- `jogadores.html`: catálogo dinâmico de jogadores.
-- `jogadores.css`: estilos específicos do catálogo.
-- `jogadores.js`: funcionalidades do catálogo.
-- `dados.json`: dados dos jogadores em formato JSON.
+- Repositório: https://github.com/Quij0/Site-clube-de-xadrez
+- GitHub Pages: https://quij0.github.io/Site-clube-de-xadrez/
 
-## Como visualizar
+## Páginas
 
-Abra o arquivo `index.html` no navegador (é necessário estar conectado à internet para carregar as fotografias externas), ou entre no link https://quij0.github.io/Site-clube-de-xadrez/index.html.
+- `index.html`: página inicial, atividades, agenda e formulário de contato.
+- `sobre.html`: história e valores do clube.
+- `jogadores.html`: catálogo de jogadores, filtros e comparador.
 
-Para testar o catálogo localmente, utilize um servidor local, como a extensão Live Server do VS Code, e abra `jogadores.html`. O uso de `fetch` exige servidor HTTP; abrir o arquivo diretamente por `file://` não funciona corretamente.
+## Funcionalidades da Atividade 4
 
-## Validação HTML
+1. Menu responsivo com botão, `aria-expanded` e atributo `hidden`.
+2. Tema claro/escuro controlado por `data-tema` e persistido em `localStorage`.
+3. Catálogo gerado pelo arquivo `dados.json`.
+4. Cards com atributos `data-*` e filtros por botões usando `dataset` e classe ativa.
+5. Detalhes de jogadores em `<dialog>`, com atualização de `src` e `alt` por `setAttribute`.
+6. Formulário com `required`, `pattern`, `min`, `minlength`, `aria-invalid` e mensagens visíveis.
+7. Funcionalidade extra: comparador de dois jogadores, mostrando país, nascimento, período de destaque e títulos mundiais.
 
-![alt text](images/NuAvaliacao.png)
+## Estrutura
 
-## Atividade 2 — SEO
+```text
+/
+├── index.html
+├── sobre.html
+├── jogadores.html
+├── style.css
+├── app.js
+├── jogadores.js
+├── dados.json
+├── README-ATIVIDADE4.md
+├── favicon.svg                 (já existente no projeto)
+├── imagem-compartilhamento.jpg (já existente no projeto)
+├── robots.txt                  (já existente no projeto)
+├── sitemap.xml                 (já existente no projeto)
+└── images/
+    ├── hero-xadrez.webp        (já existente no projeto)
+    ├── ...                     (imagens já existentes)
+    └── ilustrações SVG dos perfis
+```
 
-Arquivos adicionados: `sobre.html`, `favicon.svg`, `imagem-compartilhamento.jpg`, `robots.txt`, `sitemap.xml` e `SEO.md`.
+## Como testar localmente
 
-As imagens locais otimizadas estão na pasta `images/` em formato WebP.
+1. Baixe e extraia o pacote.
+2. Copie os arquivos para a pasta do projeto, mantendo a pasta `images`.
+3. Não apague as imagens WebP, o favicon, o arquivo de compartilhamento, `robots.txt` ou `sitemap.xml` já existentes.
+4. Abra a pasta no VS Code e inicie o **Live Server**. O uso de servidor local é necessário para o `fetch("dados.json")` funcionar em navegadores que bloqueiam `fetch` em arquivos `file://`.
+5. Teste os três links do menu, o menu móvel, os dois temas, cada filtro, o diálogo, o comparador e o formulário.
 
-## Atividade 3 — Catálogo dinâmico em JSON
+## Observação sobre as imagens do catálogo
 
-A página `jogadores.html` apresenta um catálogo de jogadores de xadrez carregado a partir de `dados.json`.
+As imagens SVG do catálogo são ilustrações genéricas de peça de xadrez, não fotografias dos jogadores. Elas evitam atribuir uma fotografia incorreta a uma pessoa. Você pode substituí-las por retratos com licença adequada, mantendo os nomes dos arquivos e os textos alternativos coerentes.
 
-### Campos do JSON
+## Formulário
 
-| Campo | Tipo | Descrição |
-|---|---|---|
-| `id` | number | Identificador único do jogador |
-| `nome` | string | Nome do jogador |
-| `titulo` | string | Título enxadrístico |
-| `anoNascimento` | number | Ano de nascimento |
-| `emAtividade` | boolean | Indica se está em atividade no catálogo |
-| `especialidades` | array | Lista de estilos ou áreas associadas ao jogador |
-| `origem` | object | Objeto com informações de origem |
-| `origem.cidade` | string | Cidade de nascimento |
-| `origem.pais` | string | País de origem |
-| `origem.continente` | string | Continente |
-| `titulosMundiais` | number | Quantidade de títulos mundiais clássicos representada no conjunto |
+O formulário valida os campos no navegador e prepara o envio por `mailto:` para `contato@clubexequemate.com.br`. O funcionamento depende de um aplicativo de e-mail configurado no dispositivo; não existe servidor para armazenar inscrições.
 
-O arquivo contém 12 registros. Os dados formam uma seleção didática para a atividade; confirme e atualize informações biográficas antes de utilizá-los como referência oficial.
+## Lighthouse e acessibilidade
 
-### Funcionalidades
+Execute o Lighthouse no Chrome ou Edge, em modo mobile e desktop. A meta do enunciado é 90 ou mais nas categorias Performance, Accessibility, Best Practices e SEO. A pontuação depende do navegador, rede, imagens e ambiente de execução; portanto, precisa ser medida depois da publicação. Otimize imagens se necessário e corrija os avisos apontados pela auditoria.
 
-- Carregamento com `fetch`, `async/await` e verificação de `response.ok`.
-- Mensagem amigável em caso de falha no carregamento.
-- Renderização segura com `<template>`, `cloneNode`, `createElement` e `textContent`.
-- Busca por nome, título, país, cidade, continente e especialidade.
-- Filtro de título gerado a partir dos dados.
-- Ordenação por nome, ano de nascimento e títulos mundiais.
-- Resumo com `reduce`, atualizado conforme os filtros.
-- Favoritos persistidos com `localStorage`, `JSON.stringify` e restaurados ao abrir.
-- Mensagem para resultados vazios e contador com `aria-live`.
+## Capturas de tela
+
+Adicione nesta seção capturas reais do site publicado:
+- `screenshots/inicio.png`
+- `screenshots/catalogo.png`
+- `screenshots/tema-escuro.png`
+- `screenshots/dialogo.png`
+
+Não inclua capturas ilustrativas como se fossem resultados reais do Lighthouse.

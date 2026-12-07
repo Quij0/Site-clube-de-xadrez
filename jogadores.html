@@ -1,117 +1,62 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="claro">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Conheça grandes jogadores de xadrez no catálogo do Clube Xeque-Mate.">
+  <meta name="description" content="Explore o catálogo de grandes jogadores de xadrez e compare suas trajetórias.">
+  <link rel="canonical" href="https://quij0.github.io/Site-clube-de-xadrez/jogadores.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Jogadores de Xadrez | Clube Xeque-Mate</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="jogadores.css">
+  <script src="app.js" defer></script>
   <script src="jogadores.js" defer></script>
+  <title>Grandes jogadores | Clube Xeque-Mate</title>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header">
-    <div class="container header-content">
-      <a class="brand" href="index.html" aria-label="Clube Xeque-Mate - início">
-        <span class="brand-mark" aria-hidden="true">♞</span>
-        <span>CLUBE <strong>XEQUE-MATE</strong></span>
-      </a>
-      <nav aria-label="Navegação principal">
-        <ul>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="sobre.html">Conheça nossa história</a></li>
-          <li><a href="index.html#atividades">Atividades</a></li>
-          <li><a href="jogadores.html" aria-current="page">Jogadores</a></li>
-          <li><a href="index.html#contato">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
+  <header class="site-header"><div class="container header-content">
+    <a class="brand" href="index.html" aria-label="Clube Xeque-Mate - início"><span class="brand-mark" aria-hidden="true">♞</span><span>CLUBE <strong>XEQUE-MATE</strong></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal"><span class="menu-icon" aria-hidden="true">☰</span><span class="sr-only">Abrir menu</span></button>
+    <nav aria-label="Navegação principal"><ul id="menu-principal" hidden>
+      <li><a href="index.html">O clube</a></li><li><a href="sobre.html">Nossa história</a></li><li><a href="jogadores.html" aria-current="page">Jogadores</a></li><li><a href="index.html#atividades">Atividades</a></li><li><a href="index.html#agenda">Agenda</a></li><li><a href="index.html#contato">Contato</a></li>
+    </ul></nav>
+    <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false"><span aria-hidden="true">◐</span> <span class="theme-label">Tema escuro</span></button>
+  </div></header>
   <main id="conteudo">
-    <section class="players-hero">
-      <div class="container">
-        <p class="eyebrow">CLUBE XEQUE-MATE • GRANDES NOMES</p>
-        <h1>Conheça os jogadores</h1>
-        <p>Explore a trajetória de grandes nomes do xadrez mundial, descubra seus estilos e encontre inspiração para sua próxima partida.</p>
+    <section class="page-hero"><div class="container"><p class="eyebrow">REFERÊNCIAS DO TABULEIRO</p><h1>Grandes nomes do xadrez.</h1><p>Conheça trajetórias marcantes e compare alguns dos maiores jogadores da história.</p></div></section>
+    <section class="section"><div class="container">
+      <p class="eyebrow">CATÁLOGO INTERATIVO</p><h2>Explore os jogadores</h2>
+      <p class="section-intro">Use os filtros para encontrar jogadores por categoria. Selecione “Ver detalhes” para conhecer um pouco mais sobre cada trajetória.</p>
+      <div class="filter-bar" role="group" aria-label="Filtrar jogadores por categoria">
+        <button class="filter-button is-active" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button class="filter-button" type="button" data-filtro="classico" aria-pressed="false">Clássicos</button>
+        <button class="filter-button" type="button" data-filtro="moderno" aria-pressed="false">Modernos</button>
+        <button class="filter-button" type="button" data-filtro="brasileiro" aria-pressed="false">Brasileiros</button>
+        <button class="filter-button" type="button" data-filtro="feminino" aria-pressed="false">Mulheres</button>
       </div>
-    </section>
+      <p id="resultado-contagem" class="result-count" aria-live="polite">Carregando jogadores...</p>
+      <div id="lista-jogadores" class="player-grid"></div>
+      <p id="erro-catalogo" class="form-feedback" role="status"></p>
+    </div></section>
 
-    <section class="section" aria-labelledby="catalogo-titulo">
-      <div class="container">
-        <p class="eyebrow">CATÁLOGO DINÂMICO</p>
-        <h2 id="catalogo-titulo">Encontre seu próximo mestre</h2>
-        <p class="section-intro">Pesquise por nome, país ou especialidade. Você também pode filtrar, ordenar e salvar seus favoritos.</p>
-
-        <div class="player-controls">
-          <div class="control-field">
-            <label for="busca">Buscar jogador</label>
-            <input id="busca" type="search" placeholder="Ex.: Magnus, Noruega, estratégia..." autocomplete="off">
-          </div>
-          <div class="control-field">
-            <label for="filtro-titulo">Filtrar por título</label>
-            <select id="filtro-titulo">
-              <option value="todos">Todos os títulos</option>
-            </select>
-          </div>
-          <div class="control-field">
-            <label for="ordenacao">Ordenar por</label>
-            <select id="ordenacao">
-              <option value="nome-asc">Nome (A–Z)</option>
-              <option value="nome-desc">Nome (Z–A)</option>
-              <option value="nascimento-asc">Mais antigos</option>
-              <option value="nascimento-desc">Mais jovens</option>
-              <option value="titulos-desc">Mais títulos mundiais</option>
-            </select>
-          </div>
-          <label class="favorites-filter">
-            <input id="somente-favoritos" type="checkbox">
-            Mostrar apenas favoritos
-          </label>
-        </div>
-
-        <section class="summary-grid" aria-label="Resumo dos jogadores">
-          <article class="summary-card"><span>Jogadores encontrados</span><strong id="total-jogadores">0</strong></article>
-          <article class="summary-card"><span>Média de idade</span><strong id="media-idade">0</strong></article>
-          <article class="summary-card"><span>Mais jovem</span><strong id="mais-jovem">—</strong></article>
-          <article class="summary-card"><span>Mais experiente</span><strong id="mais-experiente">—</strong></article>
-        </section>
-
-        <p id="contador" class="results-count" aria-live="polite">Carregando jogadores...</p>
-        <div id="mensagem" class="message" role="status" hidden></div>
-        <div id="lista-jogadores" class="players-grid" aria-label="Lista de jogadores"></div>
+    <section class="section section-soft" id="comparador"><div class="container">
+      <p class="eyebrow">FUNCIONALIDADE EXTRA</p><h2>Compare dois jogadores</h2>
+      <p class="section-intro">Escolha dois nomes para visualizar lado a lado o país, o período de destaque e os títulos mundiais.</p>
+      <div class="compare-controls">
+        <div class="form-field"><label for="jogador-a">Primeiro jogador</label><select id="jogador-a"><option value="">Selecione</option></select></div>
+        <div class="form-field"><label for="jogador-b">Segundo jogador</label><select id="jogador-b"><option value="">Selecione</option></select></div>
       </div>
-    </section>
+      <div id="resultado-comparacao" class="comparison-result" aria-live="polite"><p>Escolha dois jogadores diferentes para iniciar a comparação.</p></div>
+    </div></section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <p>© 2026 Clube Xeque-Mate. Estratégia, amizade e desafio.</p>
-      <a href="index.html">Voltar ao início</a>
+  <dialog class="player-dialog" id="dialog-jogador" aria-labelledby="dialog-nome">
+    <div class="dialog-content">
+      <button class="dialog-close" type="button" aria-label="Fechar detalhes">×</button>
+      <img id="dialog-imagem" src="images/jogador-padrao.svg" alt="Ilustração de peça de xadrez" width="220" height="220">
+      <div><p class="eyebrow">PERFIL DO JOGADOR</p><h2 id="dialog-nome">Nome do jogador</h2><p id="dialog-descricao"></p><dl class="player-facts"><div><dt>País</dt><dd id="dialog-pais"></dd></div><div><dt>Nascimento</dt><dd id="dialog-nascimento"></dd></div><div><dt>Conquistou título mundial</dt><dd id="dialog-titulos"></dd></div></dl></div>
     </div>
-  </footer>
+  </dialog>
 
-  <template id="modelo-jogador">
-    <article class="player-card">
-      <div class="player-card-top">
-        <span class="player-piece" aria-hidden="true">♟</span>
-        <span class="player-title"></span>
-      </div>
-      <div class="player-card-content">
-        <h3 class="player-name"></h3>
-        <p class="player-country"></p>
-        <dl class="player-details">
-          <div><dt>Nascimento</dt><dd class="player-birth"></dd></div>
-          <div><dt>Títulos mundiais</dt><dd class="player-world-titles"></dd></div>
-          <div><dt>Status</dt><dd class="player-status"></dd></div>
-        </dl>
-        <p class="player-specialties-label">Especialidades</p>
-        <ul class="player-tags"></ul>
-        <button class="favorite-button" type="button"></button>
-      </div>
-    </article>
-  </template>
+  <footer class="site-footer"><div class="container footer-content"><p>© 2026 Clube Xeque-Mate. Todos os direitos reservados.</p><a href="#conteudo">Voltar ao topo ↑</a></div></footer>
 </body>
 </html>
